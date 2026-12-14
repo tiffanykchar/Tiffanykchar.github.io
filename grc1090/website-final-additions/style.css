@@ -325,14 +325,9 @@ a:focus {
     box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
     position: relative;
     top: 0;
-  }
-  .card:hover {
-    transition: all 0.1s ease-in;
-    top: -2px;
-    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
-  }
- 
-  .cardphoto {
+}
+
+.cardphoto {
     max-height: 250px;
     overflow: hidden;
   }
