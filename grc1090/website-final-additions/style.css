@@ -345,6 +345,7 @@ a:focus {
   /* typography */
   .cardh3 {
     font-size: 1.75rem;
+	line-height: 1.2;
     margin: 0;
     color: rgb(120, 180, 186);
 	width: 9em;
